@@ -7,6 +7,7 @@ years: "2026 – present"
 badge: "HotNets '26"
 art: "pr"
 img: "projects/pramana-fig1.png"
+redirect_to: "https://pramana.cs.ucsb.edu/"
 links:
   - label: "Paper"
     url: "https://arxiv.org/abs/2607.26352"
