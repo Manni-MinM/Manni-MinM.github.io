@@ -23,8 +23,8 @@ Under the hood, Pramana is shaped as a thin waist: research intents at the top, 
 
 Its single contract, the *intent specification*, splits an experiment into three independent axes: the **intent** (what data to generate), the **substrate** (where to generate it), and the **mechanism** (how to produce it). The same specification can then run on any substrate.
 
-- We built a corpus of 255 data-generation intents mined from 66 published papers. The intent specification expresses all of them, while no existing tool supports more than 13%.
-- Our proof-of-concept implementation already supports 34% of the intents, more than twice the best existing tool.
+- We built a corpus of 255 data-generation intents mined from 66 published papers. The intent specification expresses all of them, while no existing tool supports more than 11%.
+- Our proof-of-concept implementation already supports 27% of the intents, more than twice the best existing tool.
 
 Pramana's artifacts include NetGent v2, a workflow-automation engine that generates realistic application traffic.
 

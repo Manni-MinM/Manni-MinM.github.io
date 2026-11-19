@@ -2,7 +2,7 @@
 title: "KubeDSM"
 description: "Kubernetes scheduling and live migration for cloud-assisted edge clusters."
 importance: 3
-years: "2025"
+years: "2025 – 2026"
 badge: "Cluster Comput."
 art: "kd"
 img: "projects/kubedsm-fig2.png"

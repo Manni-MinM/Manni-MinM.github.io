@@ -26,6 +26,7 @@ layout: default
     <div class="alf-contact">
       <div class="alf-social">
         {% if author.email %}<a class="js-email" data-user="{{ page.email_user }}" data-domain="{{ page.email_domain }}" title="Email"><i class="fas fa-envelope"></i></a>{% endif %}
+        {% if page.cv_pdf %}<a href="{{ base_path }}{{ page.cv_pdf }}" title="CV (PDF, updated {{ page.cv_updated }})"><i class="ai ai-cv"></i></a>{% endif %}
         {% if author.googlescholar %}<a href="{{ author.googlescholar }}" title="Google Scholar"><i class="ai ai-google-scholar"></i></a>{% endif %}
         {% if author.github %}<a href="https://github.com/{{ author.github }}" title="GitHub"><i class="fab fa-github"></i></a>{% endif %}
         {% if author.linkedin %}<a href="https://www.linkedin.com/in/{{ author.linkedin }}" title="LinkedIn"><i class="fab fa-linkedin"></i></a>{% endif %}

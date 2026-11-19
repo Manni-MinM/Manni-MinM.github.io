@@ -11,6 +11,8 @@ redirect_from:
 
 <div class="alf-content alf-cv" markdown="1">
 
+[Download CV (PDF, updated November 2026)](/files/Manni_Moghimi_CV.pdf){: .alf-btn .alf-btn-primary}
+
 ## Education
 
 <ul class="alf-edu">
@@ -28,16 +30,16 @@ redirect_from:
 
 <ul class="alf-edu">
   <li>
-    <span><strong>NetVibe</strong>, Project lead · UC Santa Barbara<br>A continuous network quality measurement platform that uses lightweight probes to bridge the gap between measured and experienced network quality. The project spans multiple research tracks and a real product, and I manage a team of up to five students to carry both forward.</span>
-    <span class="alf-edu-date">2025 – present</span>
-  </li>
-  <li>
-    <span><strong>Pramana</strong>, Project lead · UC Santa Barbara<br>A platform for building real-world network datasets by running actual applications under controlled and diverse network conditions (ACM HotNets 2026).</span>
+    <span><strong>Pramana</strong>, Project lead · UC Santa Barbara<br>A platform that builds real-world network datasets by running actual applications under controlled and diverse network conditions. I currently lead the project; I co-authored the HotNets 2026 paper and presented it at the poster session.</span>
     <span class="alf-edu-date">2026 – present</span>
   </li>
   <li>
+    <span><strong>NetVibe</strong>, Project lead · UC Santa Barbara<br>A platform that continuously measures network quality, with lightweight probes that turn measurement into user-readable insights, such as a network quality score, call and gaming readiness, and congestion events, on about 0.68 GB per sensor per month. The project spans multiple research tracks and a real product; I lead it and manage a team of up to five students.</span>
+    <span class="alf-edu-date">2025 – present</span>
+  </li>
+  <li>
     <span><strong>KubeDSM</strong>, Undergraduate researcher · Amirkabir University of Technology<br>Kubernetes scheduling and live migration for cloud-assisted edge clusters (<em>Cluster Computing</em>, 2026). I designed the experiments and ran the evaluation. Advised by Prof. Mahmoud Momtazpour.</span>
-    <span class="alf-edu-date">2025</span>
+    <span class="alf-edu-date">2025 – 2026</span>
   </li>
 </ul>
 
@@ -61,10 +63,12 @@ redirect_from:
 ## Skills
 
 <ul class="alf-skills">
-  <li><strong>Languages:</strong> Go, Python, TypeScript, Rust, Java</li>
-  <li><strong>Infrastructure:</strong> Docker, Kubernetes, Google Cloud, AWS, Pulumi, GitHub Actions CI/CD, Linux</li>
-  <li><strong>Data:</strong> PostgreSQL, ClickHouse, InfluxDB, Redis, SQLite</li>
-  <li><strong>AI and automation:</strong> LangChain, LangGraph, LLM agents, Model Context Protocol (MCP)</li>
+  <li><strong>Languages:</strong> Go, Python, TypeScript, Rust, Java, SQL, Bash</li>
+  <li><strong>Backend:</strong> FastAPI, Flask, SQLAlchemy, Pydantic, WebSockets, Protobuf, OAuth/JWT</li>
+  <li><strong>Frontend and Desktop:</strong> React, Next.js, Tailwind CSS, Vite, Tauri, shadcn/ui</li>
+  <li><strong>Infrastructure:</strong> Google Cloud, AWS, Pulumi, Docker, Kubernetes, Helm, GitHub Actions, Prometheus, Grafana</li>
+  <li><strong>Data:</strong> PostgreSQL, ClickHouse, InfluxDB, Redis</li>
+  <li><strong>AI and Automation:</strong> LangChain, LangGraph, Agentic Pipelines, MCP, Playwright</li>
 </ul>
 
 </div>

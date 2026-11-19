@@ -1,4 +1,7 @@
 # Homepage news, newest first. `date` is free text, shown as written.
+- date: "Nov 2026"
+  text: "Presented [Pramana](https://pramana.cs.ucsb.edu/) at the **ACM HotNets 2026** poster session."
+
 - date: "Sep 2026"
   text: "[Pramana](https://arxiv.org/abs/2607.26352) is accepted to **ACM HotNets 2026**!"
 
