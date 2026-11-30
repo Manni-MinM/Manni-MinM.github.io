@@ -18,7 +18,7 @@ redirect_from:
 <ul class="alf-edu">
   <li>
     <span><strong>Ph.D. in Computer Science</strong>, University of California, Santa Barbara<br><em>Advised by Prof. Arpit Gupta · GPA: 4.0/4.0</em></span>
-    <span class="alf-edu-date">2025 – 2030 (expected)</span>
+    <span class="alf-edu-date">2025 – Jun 2030 (expected)</span>
   </li>
   <li>
     <span><strong>B.S. in Computer Engineering</strong>, Amirkabir University of Technology</span>
@@ -43,6 +43,15 @@ redirect_from:
   </li>
 </ul>
 
+## Industry Experience
+
+<ul class="alf-edu">
+  <li>
+    <span><strong>Sotoon</strong>, Software Engineer, AI Team · Tehran, Iran<br>Built the Airflow-on-Kubernetes infrastructure for an AI pipeline that inferred customer experience from support calls.</span>
+    <span class="alf-edu-date">2022 – 2023</span>
+  </li>
+</ul>
+
 ## Publications
 
 <ol class="alf-pubs">
@@ -50,15 +59,6 @@ redirect_from:
   {% include archive-single-paper-custom.html %}
 {% endfor %}
 </ol>
-
-## Teaching
-
-<ul class="alf-edu">
-  <li>
-    <span><strong>Teaching Assistant</strong>, CS 171: Distributed Systems · UC Santa Barbara<br><em>Instructor: Prof. Amr El Abbadi</em></span>
-    <span class="alf-edu-date">Fall 2025</span>
-  </li>
-</ul>
 
 ## Skills
 

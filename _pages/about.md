@@ -56,7 +56,7 @@ Today's network data, from lab traffic to one-off speed tests, often misses how 
 <ul class="alf-edu">
   <li>
     <span><strong>Ph.D. in Computer Science</strong>, University of California, Santa Barbara<br><em>Advised by Prof. Arpit Gupta</em></span>
-    <span class="alf-edu-date">2025 – 2030 (expected)</span>
+    <span class="alf-edu-date">2025 – Jun 2030 (expected)</span>
   </li>
   <li>
     <span><strong>B.S. in Computer Engineering</strong>, Amirkabir University of Technology</span>
