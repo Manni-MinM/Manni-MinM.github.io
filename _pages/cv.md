@@ -11,7 +11,7 @@ redirect_from:
 
 <div class="alf-content alf-cv" markdown="1">
 
-[Download CV (PDF, updated November 2026)](/files/Manni_Moghimi_CV.pdf){: .alf-btn .alf-btn-primary}
+[Download CV (PDF, updated December 2026)](/files/Manni_Moghimi_CV.pdf){: .alf-btn .alf-btn-primary}
 
 ## Education
 

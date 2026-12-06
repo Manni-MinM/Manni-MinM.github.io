@@ -11,7 +11,7 @@ email_user: "manni"
 email_domain: "ucsb.edu"
 contact_note: "The best way to reach me is by email!"
 cv_pdf: "/files/Manni_Moghimi_CV.pdf"
-cv_updated: "November 2026"
+cv_updated: "December 2026"
 redirect_from:
   - /about/
   - /about.html
