@@ -18,7 +18,7 @@ redirect_from:
 <ul class="alf-edu">
   <li>
     <span><strong>Ph.D. in Computer Science</strong>, University of California, Santa Barbara<br><em>Advised by Prof. Arpit Gupta · GPA: 4.0/4.0</em></span>
-    <span class="alf-edu-date">Sep 2025 – Jun 2030 (expected)</span>
+    <span class="alf-edu-date">09/25 – 06/30 (expected)</span>
   </li>
   <li>
     <span><strong>B.S. in Computer Engineering</strong>, Amirkabir University of Technology</span>
