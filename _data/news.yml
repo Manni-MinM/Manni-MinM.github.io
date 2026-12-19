@@ -1,4 +1,7 @@
 # Homepage news, newest first. `date` is free text, shown as written.
+- date: "Dec 2026"
+  text: "Our paper *Rethinking Network Foundation Models: From Bigger Models to Better Data* was presented at the [NTC-R workshop](https://ntc-reloaded.github.io/) at **ACM CoNEXT 2026** in Utrecht."
+
 - date: "Nov 2026"
   text: "Presented [Pramana](https://pramana.cs.ucsb.edu/) at the **ACM HotNets 2026** poster session."
 
